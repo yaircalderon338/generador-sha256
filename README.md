@@ -1,1 +1,1 @@
-# generador-sha256
+generador-sha256
